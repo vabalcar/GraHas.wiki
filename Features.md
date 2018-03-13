@@ -1,0 +1,1 @@
+There are no currently implemented features, but stay tuned for features mentioned in [specification](https://github.com/vabalcar/GraHas/wiki/Specification) ;).
