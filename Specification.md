@@ -1,4 +1,4 @@
-# Feature list
+# List of planned features
 * support of common graph representations
   * adjacency matrix
   * adjacency list
