@@ -1,4 +1,4 @@
-GraHas is shorter form of "Graphs in Haskell" and as you can guess, it's a library for working with graphs in Haskell.
+GraHas is a shorter form of "graphs in Haskell" and as you can guess, it's a library for working with graphs in Haskell.
 
 List of all planned features can be found in [specification](https://github.com/vabalcar/GraHas/wiki/Specification).
 
