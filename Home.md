@@ -1,5 +1,5 @@
-GraHas is a shorter form of "graphs in Haskell" and as you can guess, it's a library for working with graphs in Haskell.
+GraHas is short form of "graphs in Haskell" and as you can guess, it's a library for working with graphs in Haskell.
 
-List of all planned features can be found in [specification](https://github.com/vabalcar/GraHas/wiki/Specification).
+Current feature list can be found in the [list of features](https://github.com/vabalcar/GraHas/wiki/Features).
 
-Current feature list with descriptions can be found in [list of features](https://github.com/vabalcar/GraHas/wiki/Features).
+Technical details of each feature can be found in comments of a function that implements the feature.
